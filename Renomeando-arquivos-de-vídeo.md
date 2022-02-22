@@ -10,6 +10,8 @@ Para iniciar a renomeação, eu gosto de parsear arquivo por arquivo através do
 
 `rename -n -v 's|(.{5})$||' *`  para remover os últimos 5
 
-`rename 's|\.| |g' *`  para remover todas as ocorrências do caractere `.`
+`rename -n -v 's|\.| |g' *`  para remover todas as ocorrências do caractere `.`
 
 `rename -n -v 's|$|.mkv|g' *`  para incluir o tipo de arquivo
+
+`rename -n -v 's|^0||' *` para remover os zeros (0) às esquerdas antecedendo até o numeral 9.
