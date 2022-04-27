@@ -16,3 +16,6 @@ Se você não especificar um número, então o comportamento padrão do _output_
 **/dev/null** é um dispositivo nulo que pega qualquer _output_ que você quiser e joga fora, pode ser útil para reter qualquer _output_.
 
 Nota: `2&1>` é uma síntaxe mais antiga que ainda funciona, em contrapartida o `&>` é mais atual e não funciona em sistemas mais antigos.
+
+
+2>&-
