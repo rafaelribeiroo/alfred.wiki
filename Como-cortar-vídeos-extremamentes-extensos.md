@@ -4,4 +4,5 @@ A maioria de serviços web que fornecem edição de vídeo tem um limite de arma
 
 
 Como forçar uma legenda em um arquivo de vídeo
+
 `ffmpeg -i file.mkv -vf subtitles=subtitle.srt file.mkv`
