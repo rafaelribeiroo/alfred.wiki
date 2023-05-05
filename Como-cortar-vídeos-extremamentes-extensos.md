@@ -3,6 +3,6 @@ A maioria de serviços web que fornecem edição de vídeo tem um limite de arma
 `ffmpeg -i file.mkv -vcodec copy -acodec copy -ss HH:MM:SS -to HH:MM:SS file_cutted.mkv`
 
 
-Como forçar uma legenda em um arquivo de vídeo
+Como alterar o áudio do arquivo no arquivo de corte
 
-`ffmpeg -i file.mkv -vf subtitles=subtitle.srt file.mkv`
+`ffmpeg -i file.mkv -c:v libx264 -c:a ac3 -crf 20 -map 0:v:0 -map 0:a:1 -vcodec copy -acodec copy -ss HH:MM:SS -to HH:MM:SS file.mkv`
