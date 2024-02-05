@@ -18,4 +18,6 @@ Para iniciar a renomeação, eu gosto de parsear arquivo por arquivo através do
 
 `rename -n -v 's| \(.*\)||' *` para remover tudo que estiver entre parêntesis (ao vivo).
 
+`rename -v 's|(Chapter [a-zA-Z]+) ||' *.{mkv,srt}` para alterar os videos de ST.
+
 _OBS:_ Enquanto o -n serve para visualizar o que será editado, o -v aplicará de fato as alterações.
